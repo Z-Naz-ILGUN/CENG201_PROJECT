@@ -72,6 +72,17 @@ public class OrderList {
         return size;
     }
 
+    // COPIES ORDERS TO AN ARRAY FOR SORTING
+    public Order[] toArray() {
+        Order[] array = new Order[size];
+        Node current = head;
+        for (int i = 0; i < size; i++) {
+            array[i] = current.data;
+            current = current.next;
+        }
+        return array;
+    }
+
 // PRINTS ALL ORDERS
     public void printList() {
         if (head == null) {
